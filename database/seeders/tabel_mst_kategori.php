@@ -1,0 +1,55 @@
+<?php
+
+namespace Database\Seeders;
+
+use Illuminate\Database\Console\Seeds\WithoutModelEvents;
+use Illuminate\Database\Seeder;
+use Illuminate\Support\Facades\DB;
+
+class tabel_mst_kategori extends Seeder
+{
+    /**
+     * Run the database seeds.
+     */
+    public function run(): void
+    {
+        DB::table('sys_table')->where(['gmenu' => 'master', 'dmenu' => 'mstktgr'])->delete();
+
+        DB::table('sys_table')->insert([
+            'gmenu' => 'master',
+            'dmenu' => 'msktgr',
+            'urut' => '1',
+            'field' => 'id',
+            'alias' => 'ID Kategori',
+            'type' => 'hidden',
+            'length' => '255',
+            'decimals' => '0',
+            'default' => '',
+            'validate' => 'nullable',
+            'primary' => '1',
+            'filter' => '1',
+            'list' => '0',
+            'show' => '1',
+            'query' => ''
+        ]);
+
+        DB::table('sys_table')->insert([
+            'gmenu' => 'master',
+            'dmenu' => 'msktgr',
+            'urut' => '2',
+            'field' => 'nama',
+            'alias' => 'Nama Kategori',
+            'type' => 'string',
+            'length' => '255',
+            'decimals' => '0',
+            'default' => '',
+            'validate' => 'required',
+            'primary' => '0',
+            'filter' => '1',
+            'list' => '1',
+            'show' => '1',
+            'query' => '',
+            'class' => ''
+        ]);
+    }
+}

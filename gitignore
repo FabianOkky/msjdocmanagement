@@ -1,0 +1,47 @@
+# Laravel
+/vendor/
+/node_modules/
+/public/hot
+/public/storage
+/storage/*.key
+/storage/app/public/*
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/testing/*
+/storage/framework/views/*
+/storage/logs/*
+/bootstrap/cache/*
+
+# Environment — berisi DB password, Gmail key, APP_KEY
+# JANGAN PERNAH DI-COMMIT
+.env
+.env.*
+!.env.example
+
+# Seeders berisi data kredensial & data internal perusahaan
+# JANGAN DI-COMMIT
+database/seeders/data_mn_legalitas.php
+database/seeders/data_mn_keahlian.php
+database/seeders/data_mn_alat.php
+
+# Build output
+/public/build
+/public/css/app.css
+/public/js/app.js
+npm-debug.log
+yarn-error.log
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# PHP
+*.cache
+*.log
